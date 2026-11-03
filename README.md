@@ -36,7 +36,7 @@ Hey folks! I'm **Vishwanath Barve**, an **AI/ML Engineer**, **Full-Stack Softwar
 
 Currently pursuing my undergraduate studies at the **Indian Institute of Technology Jodhpur (IITJ)**, I actively work across software engineering, artificial intelligence, competitive programming, and applied research.
 
-**Competitive programming** has been a significant part of my journey, with over 8 years of coding experience. I've solved **1500+ problems** across platforms including LeetCode, CSES, HackerRank, and other international coding platforms. I'm a **Codeforces Expert** and **CodeChef 4★** programmer, with a 2000+ rating and a **Global Top 100** ranking in DSA. Some of my most notable competitive achievements include securing **Rank 2 at ICPC GRCPC**, becoming a **Regional Champion**, and achieving **Global Rank 4 at the ICPC RSU Oklahoma Intercontinental Invitational 2026**. I've also received **Highest Honors at ICPC**, secured **Rank 177 at Huawei UCSOC 2026**, and been a **Microsoft India Excel Championship National Finalist**. Alongside competitive programming, I hold **WorldQuant BRAIN Gold** recognition and actively mentor aspiring competitive programmers.
+**Competitive programming** has been a significant part of my journey, with over 8 years of coding experience. I've solved **1500+ problems** across various coding platforms. I'm a **Codeforces Expert** and **CodeChef 4★** programmer, with a 2000+ rating and a **Peak Global Top 50** ranking in DSA in my peak time. Some of my most notable competitive achievements include securing **Rank 2 at ICPC GRCPC**, becoming a **Regional Champion**, and achieving **Global Rank 4 at the ICPC RSU Oklahoma Intercontinental Invitational 2026**. I've also received **Highest Honors at ICPC**, secured **Rank 177 at Huawei UCSOC 2026** and securing **Rank 8 in the ICPC Far Russia Eastern Qualification Round 2026**, and been a **Microsoft India Excel Championship National Finalist**. Alongside competitive programming, I hold **WorldQuant BRAIN Gold** recognition and actively mentor aspiring competitive programmers.
 
 Beyond competitive programming, I enjoy building things and participating in **hackathons**. I've **won 3 hackathons**, including the Hacktoberfest HackFest, and secured finalist positions across 10+ hackathons. I've also served as a **hackathon jury on 3 occasions**, evaluating projects and technical implementations. Being on both sides of the hackathon ecosystem has given me a broader perspective on building, presenting, and evaluating.
 
@@ -153,7 +153,8 @@ Open-source archive maintained by ICPC rank holders: roadmaps, verified lectures
 | **ICPC RSU Oklahoma Intercontinental Invitational '26** — Global Rank 4 | **3× hackathon winner** (incl. Hacktoberfest HackFest) · finalist in 10+ |
 | **ICPC GRCPC** — Rank 2 · **Regional Champion** · Highest Honors | **3× hackathon jury** member |
 | **Huawei UCSOC 2026** — Rank 177 | **Okinawa CodeRace 2026** — Champion |
-| **CodeChef** — 4★ · 2000+ rating · DSA global rank < 100 | **Microsoft India Excel Championship** — National Finalist |
+| **ICPC Far Russia Eastern Qualification 2026 - Rank 8**
+| **CodeChef** — 4★ · 2000+ rating · DSA global rank < 50 in Peak Time | **Microsoft India Excel Championship** — National Finalist |
 | **Codeforces** — Expert | **WorldQuant BRAIN** — Gold |
 | **HackerRank** — 5★ Gold in C++, Java, Python | **Google Big Code 2026** — Finalist |
 | **1500+** problems solved (LeetCode, CSES, HackerRank, more) | **Nexus Spring of Code 2026** — Top 50 contributor |
