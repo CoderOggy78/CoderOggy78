@@ -153,7 +153,7 @@ Open-source archive maintained by ICPC rank holders: roadmaps, verified lectures
 | **ICPC RSU Oklahoma Intercontinental Invitational '26** — Global Rank 4 | **3× hackathon winner** (incl. Hacktoberfest HackFest) · finalist in 10+ |
 | **ICPC GRCPC** — Rank 2 · **Regional Champion** · Highest Honors | **3× hackathon jury** member |
 | **Huawei UCSOC 2026** — Rank 177 | **Okinawa CodeRace 2026** — Champion |
-| **ICPC Far Russia Eastern Qualification 2026 - Rank 8**
+| **ICPC Far Russia Eastern Qualification 2026 - Rank 8** | USAII Global Hackathon Mentor
 | **CodeChef** — 4★ · 2000+ rating · DSA global rank < 50 in Peak Time | **Microsoft India Excel Championship** — National Finalist |
 | **Codeforces** — Expert | **WorldQuant BRAIN** — Gold |
 | **HackerRank** — 5★ Gold in C++, Java, Python | **Google Big Code 2026** — Finalist |
