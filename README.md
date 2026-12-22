@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./assets/oggy-mascot.png" width="148" alt="Oggy, a waving purple cat robot with two white ring eyes">
-  <h1>Vishwanath Barve <sub>(Oggy)</sub></h1>
+  <h1>Vishwanath Barve</h1>
   <p><strong>Program Manager @ OSCode · Software Engineer · ML Researcher</strong><br>
   IIT Jodhpur ’29 · ICPC Rank Holder · Developer Relations &amp; Mentorship</p>
 
