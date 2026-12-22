@@ -157,7 +157,7 @@ I’ve coached competitive programmers and work on **algorithms, data structures
 
 ## Education & credentials
 
-- <img src="./assets/logos/iit-jodhpur.png" height="27" alt=""> **IIT Jodhpur** · B.Sc. in Applied Artificial Intelligence & Data Science, 2026–present · Class of 2029.
+- **IIT Jodhpur** · B.Sc. in Applied Artificial Intelligence & Data Science, 2026–present · Class of 2029.
 - **Yashwantrao Chavan Maharashtra Open University** · B.A. studies in Psychology, 2025–present.
 - **Pimpri Chinchwad University** · B.Tech. studies in Computer Science & Engineering, Aug 2025–Mar 2026.
 - **University of Oxford** · COMPOS mathematics enrichment programme, 2024–25.
