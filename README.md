@@ -1,306 +1,204 @@
 <div align="center">
+  <img src="./assets/oggy-mascot.png" width="148" alt="Oggy, a waving purple cat robot with two white ring eyes">
+  <h1>Vishwanath Barve <sub>(Oggy)</sub></h1>
+  <p><strong>Program Manager @ OSCode · Software Engineer · ML Researcher</strong><br>
+  IIT Jodhpur ’29 · ICPC Rank Holder · Developer Relations &amp; Mentorship</p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=260&section=header&text=Vishwanath%20Barve&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Competitive%20Programmer&descAlignY=58&descSize=18" width="100%"/>
-
-<a href="https://github.com/CoderOggy78"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=4FC3F7&center=true&vCenter=true&width=950&height=50&lines=Hi%2C+I'm+Oggy+%F0%9F%91%8B+%E2%80%94+AI%2FML+%2B+Theoretical+CS+%2B+Software;ICPC+RSU+Oklahoma+Intercontinental+'26+%E2%80%94+Global+Rank+4+%F0%9F%8F%86;ICPC+GRCPC+Rank+2+%C2%B7+Regional+Champion+%C2%B7+Highest+Honors;Codeforces+Expert+%C2%B7+CodeChef+4%E2%98%85+%C2%B7+Global+Top+100+%E2%9A%A1;Research+%40+IIT+Gandhinagar+%C2%B7+IIT+Ropar+%C2%B7+IIT+Roorkee+%C2%B7+IIT+BHU;17%C3%97+Open-Source+Mentor+%C2%B7+3%C3%97+Hackathon+Winner" alt="Typing SVG" /></a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/vishwanathbarve-151146323"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:vishwanathbarve1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://topmate.io/vishwanath_barve"><img src="https://img.shields.io/badge/Topmate-Book%20a%20Call-FF6B6B?style=for-the-badge"/></a>
-<a href="https://icpc.global/ICPCID/EDDQBADH7378"><img src="https://img.shields.io/badge/ICPC%20ID-EDDQBADH7378-E63946?style=for-the-badge"/></a>
-<!-- TODO: add your real links, then uncomment
-<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/Codeforces-Expert-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
-<a href="https://www.codechef.com/users/YOUR_HANDLE"><img src="https://img.shields.io/badge/CodeChef-4%E2%98%85-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
--->
-<img src="https://img.shields.io/badge/IIT%20Jodhpur-'29-000000?style=for-the-badge"/>
-<img src="https://komarev.com/ghpvc/?username=CoderOggy78&label=Profile%20Views&color=2C5364&style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ICPC-Global%20Rank%204%20(RSU%20Oklahoma%20'26)-E63946?style=flat-square"/>
-<img src="https://img.shields.io/badge/ICPC%20GRCPC-Rank%202-E63946?style=flat-square"/>
-<img src="https://img.shields.io/badge/Codeforces-Expert-1F8ACB?style=flat-square&logo=codeforces&logoColor=white"/>
-<img src="https://img.shields.io/badge/CodeChef-4%E2%98%85%20%7C%202000%2B%20%7C%20Global%20Top%20100-5B4638?style=flat-square&logo=codechef&logoColor=white"/>
-<img src="https://img.shields.io/badge/HackerRank-5%E2%98%85%20C%2B%2B%20%7C%20Java%20%7C%20Python-00EA64?style=flat-square&logo=hackerrank&logoColor=black"/>
-<img src="https://img.shields.io/badge/Solved-1500%2B%20problems-F4A261?style=flat-square"/>
-
+  <a href="https://www.linkedin.com/in/vishwanath-barve-151146323/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/CoderOggy78?tab=repositories"><img src="https://img.shields.io/badge/Repositories-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories"></a>
+  <a href="mailto:vishwanathbarve1@gmail.com"><img src="https://img.shields.io/badge/Email-242938?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://topmate.io/vishwanath_barve"><img src="https://img.shields.io/badge/Mentorship-6C3CF0?style=for-the-badge" alt="Mentorship on Topmate"></a>
 </div>
 
-<br/>
+<p align="center">
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#competitive-programming">Competitive programming</a> ·
+  <a href="#research-experience">Research</a> ·
+  <a href="#software-engineering-experience">Engineering</a> ·
+  <a href="#tech-stack">Tech stack</a>
+</p>
 
-## About Me
+## About me
 
-Hey folks! I'm **Vishwanath Barve**, an **AI/ML Engineer**, **Full-Stack Software Developer**, and **Theoretical Computer Science** enthusiast passionate about building intelligent systems, solving complex algorithmic problems, and exploring the intersection of AI and computer science.
+Hey, I’m **Vishwanath Barve (Oggy)**, an IIT Jodhpur undergraduate studying **Applied Artificial Intelligence & Data Science**. I work across software engineering, machine learning research, and competitive programming. I enjoy taking a problem from the math and algorithm design through implementation, evaluation, and deployment.
 
-Currently pursuing my undergraduate studies at the **Indian Institute of Technology Jodhpur (IITJ)**, I actively work across software engineering, artificial intelligence, competitive programming, and applied research.
+I’m a **Program Manager at OSCode** in Pune, a **machine learning research intern at IIT Gandhinagar’s C4 Lab**, and an **ICPC rank holder** with experience coaching competitive programmers. I’ve spent 8+ years coding, solved 1,500+ programming problems, and mentored 500+ students and developers through open-source programs and technical communities.
 
-**Competitive programming** has been a significant part of my journey, with over 8 years of coding experience. I've solved **1500+ problems** across various coding platforms. I'm a **Codeforces Expert** and **CodeChef 4★** programmer, with a 2000+ rating and a **Peak Global Top 50** ranking in DSA in my peak time. Some of my most notable competitive achievements include securing **Rank 2 at ICPC GRCPC**, becoming a **Regional Champion**, and achieving **Global Rank 4 at the ICPC RSU Oklahoma Intercontinental Invitational 2026**. I've also received **Highest Honors at ICPC**, secured **Rank 177 at Huawei UCSOC 2026** and securing **Rank 8 in the ICPC Far Russia Eastern Qualification Round 2026**, and been a **Microsoft India Excel Championship National Finalist**. Alongside competitive programming, I hold **WorldQuant BRAIN Gold** recognition and actively mentor aspiring competitive programmers.
-
-Beyond competitive programming, I enjoy building things and participating in **hackathons**. I've **won 3 hackathons**, including the Hacktoberfest HackFest, and secured finalist positions across 10+ hackathons. I've also served as a **hackathon jury on 3 occasions**, evaluating projects and technical implementations. Being on both sides of the hackathon ecosystem has given me a broader perspective on building, presenting, and evaluating.
-
-Beyond technical work, I strongly believe in **giving back to the developer community**. As a **17× Open Source Mentor**, I've mentored hundreds of developers, guided contributors through open-source programs, and conducted technical workshops. I currently contribute to developer communities including **AWS Student Builders Group IIT Jodhpur (Lead)**, **Swift Coding Club IITJ (Lead)**, and **Kotlin User Group Pune (Organizer)**.
-
-**My technical interests include:**
-
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Large Language Models (LLMs)
-- ⚙️ Software Engineering & Distributed Systems
-- 📐 Algorithms & Data Structures
-- 🔬 Theoretical Computer Science
-- 🏆 Competitive Programming
-- 🌍 Open Source
-- ☁️ Cloud Computing
-
-I am always open to discussing **research collaborations, AI engineering opportunities, software development, open-source initiatives, and innovative projects**.
-
-```python
-class Oggy:
-    def __init__(self):
-        self.role       = "AI/ML Engineer · Full-Stack Developer · TCS Enthusiast"
-        self.school     = "Indian Institute of Technology Jodhpur"
-        self.focus      = ["Applied ML", "LLMs", "Software Engineering", "Algorithms", "Competitive Programming"]
-        self.cp         = {"ICPC": "Global Rank 4 (RSU Oklahoma '26)", "GRCPC": "Rank 2", "Codeforces": "Expert", "CodeChef": "4★ · Global Top 100"}
-        self.community  = ["AWS SBG IITJ Lead", "Swift Coding Club IITJ Lead", "Kotlin UG Pune Organizer", "ICPC Campus Ambassador", "17x OSS Mentor"]
-        self.open_to    = ["research collabs", "AI engineering", "hard problems", "open source"]
-```
-
-<div align="center">
-
-| **Research** | **Security** | **Community** |
-|:---:|:---:|:---:|
-| Geospatial / environmental ML, genomic pipelines, aerospace AI, LLM evaluation, software engineering, theoretical CS, algorithmic research | Network security, vulnerability assessment, security automation | Mentored 500+ students, led 2,000+ member communities, 17× open-source mentor, 3× hackathon jury |
-
-</div>
-
-<br/>
+| Area | What I work on |
+| :--- | :--- |
+| **Software engineering** | Full-stack applications, backend APIs, developer tools, cloud infrastructure, and distributed systems |
+| **AI & ML research** | Explainable deep learning, LLM evaluation, geospatial ML, and scientific data analysis |
+| **Competitive programming** | Algorithms, data structures, theoretical computer science, contest prep, and coaching |
+| **Developer relations** | Open-source programs, campus chapters, technical workshops, and contributor mentorship |
 
 ## Currently
 
-| | |
-|:---:|---|
-| 🏛️ | **Applied Machine Learning Research Intern, IIT Gandhinagar** |
-| 🦠 | **VirionLens** — explainable virus classification from TEM images (ResNet / DenseNet + Grad-CAM) |
-| 🧠 | **NeuroLens-AI** — explainable brain-tumor MRI classification (EfficientNetB0, ~97% val. accuracy) |
-| 🧬 | **ONYX** — multi-signal ML for predicting bacteriophage & zoonotic viral hosts from genomic sequence |
-| 📚 | **AWS SBG IIT Jodhpur Lead** · **Swift Coding Club IITJ Lead** · **Kotlin User Group Pune Organizer** · **ICPC Campus Ambassador** · **Google ELP Pune Circle** |
-| 🎓 | **GCI World (Sept program), University of Tokyo** · Advanced ML @ Johns Hopkins · Deep Learning @ MIT |
+- <img src="./assets/logos/oscode.png" height="27" alt=""> **OSCode · Program Manager, Pune**. I plan open-source programs, coordinate campus outreach, and help student teams launch chapters and create contribution opportunities. [OSCode](https://www.linkedin.com/company/oscode/)
+- <img src="./assets/logos/iit-gandhinagar.png" height="27" alt=""> **IIT Gandhinagar · ML Research Intern, C4 Lab**. I apply machine learning to green chemistry as part of the lab’s research.
+- <img src="./assets/logos/google-for-education.png" height="15" alt=""> **Google for Education · ELP Circle Facilitator, Pune Division**. I facilitate the Pune circle and previously delivered applied CS workshops on AI and cloud tools.
 
-<br/>
+## Featured projects
 
-## Featured Projects
+### Software, developer tools & learning
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | Technical details |
+| :--- | :--- |
+| [**Winter Research Desk**](https://github.com/CoderOggy78/winter-research-desk) | Research internship planner for Indian undergraduates. Includes a searchable directory of 1,400+ IIT faculty members, application and follow-up tracking, and CSV/JSON import and export. `React` `TypeScript` `Tailwind CSS` `Vite` |
+| **ICPC Codex** | An open-source competitive programming archive maintained by ICPC rank holders and active contestants. Curates lectures, problem sets, and a roadmap from beginner through 2400 rating. `React` `Node.js` `Express` `MongoDB` |
+| [**TensorArcade**](https://github.com/CoderOggy78/TensorArcade) | An open-access curriculum covering the mathematics behind ML through deep learning, generative AI, and MLOps. Includes project blueprints and reference sheets. |
 
-### 🦠 VirionLens
-**Explainable TEM Virus Image Classification**
+### Machine learning & scientific computing
 
-End-to-end deep learning pipeline on 4,300+ electron-microscopy images: transfer learning (ResNet, DenseNet), augmentation, fine-tuning, macro-F1 / confusion-matrix evaluation, **Grad-CAM** explanations, confidence scoring and error analysis. Next: uncertainty estimation, OOD detection, calibration, live inference UI.
-
-`Python` `PyTorch` `CNN` `Grad-CAM` `Colab`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 NeuroLens-AI
-**Explainable Brain Tumor Classification from MRI**
-
-4-class classifier (Glioma · Meningioma · Pituitary · No Tumor) using EfficientNetB0 transfer learning on ~5,600 balanced images, **~97% validation accuracy**, with confidence scores, confusion matrices and visual interpretation of predictions.
-
-`Python` `EfficientNet` `CNN` `Deep Learning`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧬 ONYX
-**Multi-signal ML for Bacteriophage & Zoonotic Viral Host Prediction**
-
-Genomic-sequence pipeline from DNA encoding and feature extraction to model training and evaluation; integration validated end-to-end on a controlled synthetic set (200 sequences) before real-data benchmarking.
-
-`Python` `NumPy` `Machine Learning` `Genomics`
-
-</td>
-<td width="50%" valign="top">
-
-### 📖 ICPC Codex
-**The Free Competitive Programming Vault**
-
-Open-source archive maintained by ICPC rank holders: roadmaps, verified lectures and problem sets to climb from 0 → 2400 rating. **1,000+ daily users.**
-
-`React` `Node.js` `Express` `MongoDB` `Tailwind`
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<sub>More: GenomeChain (federated multi-omics ML + blockchain, MIT) · PRSentinel (LangGraph PR review agents) · TrafficEye · AeroGuard (turbofan digital twin) · LLMHarness · AgentLens</sub>
-</div>
-
-<br/>
-
-## Achievements
-
-<div align="center">
-
-| 🥇 Competitive Programming | 🎖️ Recognition & Hackathons |
-|---|---|
-| **ICPC RSU Oklahoma Intercontinental Invitational '26** — Global Rank 4 | **3× hackathon winner** (incl. Hacktoberfest HackFest) · finalist in 10+ |
-| **ICPC GRCPC** — Rank 2 · **Regional Champion** · Highest Honors | **3× hackathon jury** member |
-| **Huawei UCSOC 2026** — Rank 177 | **Okinawa CodeRace 2026** — Champion |
-| **ICPC Far Russia Eastern Qualification 2026 - Rank 8** | USAII Global Hackathon Mentor
-| **CodeChef** — 4★ · 2000+ rating · DSA global rank < 50 in Peak Time | **Microsoft India Excel Championship** — National Finalist |
-| **Codeforces** — Expert | **WorldQuant BRAIN** — Gold |
-| **HackerRank** — 5★ Gold in C++, Java, Python | **Google Big Code 2026** — Finalist |
-| **1500+** problems solved (LeetCode, CSES, HackerRank, more) | **Nexus Spring of Code 2026** — Top 50 contributor |
-| | **Microsoft Elevate Educator Expert** 2026–27 |
-| | Young Scientist Awardee · Aspire Leaders '26 · Google GEAR Mentee |
-
-</div>
-
-<br/>
-
-## 🤝 Open Source Mentorship
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/GSSoC%202026-Mentor-1A1F3D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GSSoC%202025-Mentor-1A1F3D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SWOC-Social%20Winter%20of%20Code-2E3A59?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/KWoC-Kharagpur%20Winter%20of%20Code-003057?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Elite%20Coders-Winter%20of%20Code-EFC3CB?style=for-the-badge&logoColor=black"/>
-<img src="https://img.shields.io/badge/Open%20Source%20Connect-Global%20Mentor-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/USAII-Certified%2FMentor-2b2b2b?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Unstop-Mentor-00A5EC?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Topmate-1%3A1%20Mentor-FF6B6B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Google-Student%20Ambassador-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-
-<br/><br/>
-
-<sub>Mentor across 16+ open-source programs and cohorts — 500+ students mentored, 17× open-source mentor.</sub>
-
-</div>
-
-<br/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=cpp,c,java,py,js,ts,kotlin,swift,go,rust,ruby,bash,matlab&theme=dark&perline=13" />
-
-**AI / ML / Data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,opencv,jupyter,latex&theme=dark&perline=8" />
-
-**Web & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,nodejs,express,django,flask,fastapi,tailwind,html,css&theme=dark&perline=11" />
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,dynamodb,supabase,firebase&theme=dark&perline=8" />
-
-**Cloud · DevOps · Tools**
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,linux,git,github,gitlab,githubactions,jenkins,postman,vscode&theme=dark&perline=12" />
-
-<br/>
-
-`Reinforcement Learning` · `Unsupervised Learning` · `Interpretable ML` · `Grad-CAM / XAI` · `Transfer Learning` · `LLMs` · `LLM Evaluation` · `Distributed Systems` · `Geospatial ML` · `Post-Quantum Cryptography` · `Vulnerability Analysis` · `Security Automation` · `LangGraph` · `Federated Learning`
-
-</div>
-
-<br/>
+| Project | Technical details |
+| :--- | :--- |
+| [**The Shape of Neural Space**](https://github.com/CoderOggy78/the-shape-of-neural-space) | Interactive research exhibition and benchmark for clusterless Bayesian decoding of position from unsorted hippocampal spikes. `Python` `NumPy` `SciPy` · [Live exhibition](https://coderoggy78.github.io/the-shape-of-neural-space/) |
+| [**EvoBrain**](https://github.com/CoderOggy78/SelfEvolvingModel) | Experimental neuroevolution framework that expands hidden layers when training plateaus and retrieves past activations from a vector index. `PyTorch` `FAISS` |
+| [**TrafficEye**](https://github.com/CoderOggy78/TrafficEye) | Runs object detection in the browser on camera feeds, images, and videos. Turns detections into traffic counts and congestion trends without a server-side inference service. `TensorFlow.js` `COCO-SSD` |
+| **NeuroLens-AI** | Four-class brain MRI classifier using EfficientNetB0 transfer learning. Includes per-class evaluation, confidence scores, and visual explanations. Approximately 97% validation accuracy on the project dataset. `Python` `EfficientNetB0` |
+| **VirionLens** | Explainable classification of electron microscopy images, with per-class evaluation and visual explanations. `Python` `PyTorch` |
+| [**Neural Latent-Space Dynamics**](https://github.com/CoderOggy78/NeuroScience-ML1) | Research code for aligning neural recordings across modalities using cross-attention and modeling latent trajectories. `Python` `PyTorch` |
 
 <details>
-<summary><b>Full research & industry timeline</b></summary>
-<br/>
+<summary><strong>More projects</strong></summary>
 
-**Research**
-- **Applied ML Research Intern** — IIT Gandhinagar *(Incoming)*
-- **Research Intern, VLED Lab** — IIT Ropar *(1 month, Oct 2026)*
-- **ML Research Intern** — IIT Roorkee *(Jun – Oct 2026)* · Ganga River water-quality ML, geospatial + oceanographic analytics
-- **Summer Research Intern** — IIT (BHU) Varanasi *(2026 – Present)*
-- **Summer Research Intern** — IIIT Pune · post-quantum cryptography for IoT *(2026)*
-- **Research Intern, Cybersecurity** — Pune Institute of Computer Technology *(2026 – Present)*
-- **AI/ML Analysis Working Group Researcher** — NASA *(Oct 2025 – May 2026)*
-- **Research Contributor, Project GenomeChain** — MIT *(2026)*
-- **Research Intern** — India Space Week *(2026)* · **Trainee** — Agnirva Space Community *(2025)*
-- **Reviewer** — International Journal of Innovative Research in Technology *(2025 – 2026)*
+**ONYX** (sequence ML research) · **GenomeChain** (federated multi-omics ML) · **PRSentinel** (automated PR review) · **AeroGuard** (turbofan digital twin) · **LLMHarness** (LLM evaluation) · **AgentLens**.
 
-**Industry**
-- **AI Engineer (Freelance)** — Outlier *(Mar – Jun 2026)* · benchmarked 1,000+ LLM responses, built 50+ prompting/eval workflows, error analysis across 10+ domains
-- **Software Engineer Intern** — Senior Sensee *(Apr – May 2026)* · scalable backend services & APIs, 20+ issues resolved
-- **AI Intern** — Codacy *(Mar – Apr 2025)* · LLM-based code-intelligence workflows
-- **Software Engineer (Part-time)** — StudyMart *(Jan 2023 – Feb 2025)* · 15+ full-stack features, 10+ REST APIs, platform serving 4,000+ users
-- **Security Engineer** — Novaq, Philippines *(2025 – 2026)*
-- **ML Intern** — FlyRank AI · **Founding Technical Team Lead** — Grabit
+</details>
 
-**Mentorship & Leadership**
-- **Lead** — AWS Student Builders Group, IIT Jodhpur · **Lead** — Swift Coding Club, IITJ · **Organizer** — Kotlin User Group, Pune
-- **Student Mentor & Campus Ambassador** — ICPC AsiaWest Amritapuri *(2026 – Present)*
-- **Core Team Lead** — AWS Security User Group, APAC
-- **Google ELP** — Pune Circle Leader / Higher-Ed Community Facilitator · **Mentee** — Google for Startups
-- **Mentor & Elevate Educator** — Microsoft *(2025 – 2026)* · **Course Instructor** — Udemy
-- Mentor across **16+ open-source programs** (GSSoC '25 & '26, SWOC, KWoC, Elite Coders Winter of Code, Open Source Connect Global, Summer/Winter of Code) · Mentor, USAII · Mentor, Unstop · Mentor, USAII 2026 Hackathon
-- **Hackathon jury (3×)** — incl. Innovate Nations Hackathon
+## Competitive programming
+
+I’ve coached competitive programmers and work on **algorithms, data structures, and theoretical computer science**. My contest results span ICPC regionals and invitationals, along with rated practice on Codeforces and CodeChef.
+
+| Contest or platform | Result |
+| :--- | :--- |
+| **ICPC RSU Oklahoma Intercontinental Invitational 2026** | **Global Rank 4** |
+| **ICPC Greece Regional Collegiate Programming Contest 2026 (online)** | **Rank 2** · **Regional Champion** · **Highest Honors** |
+| **ICPC Russian Far East Qualification Round 2026** | **Rank 8** |
+| <img src="./assets/logos/huawei.svg" height="25" alt=""> **Huawei UCSOC 2026** | **Global Rank 177** |
+| **빼빼로컵 2026** | **Rank 27** |
+| <img src="./assets/logos/codeforces.svg" height="25" alt=""> **Codeforces** | **Expert** |
+| <img src="./assets/logos/codechef.svg" height="25" alt=""> **CodeChef** | **4★** in competitive programming · **2,000+ DSA rating** · **Global Top 50 DSA peak** |
+| <img src="./assets/logos/hackerrank.svg" height="25" alt=""> **HackerRank** | **5★ Gold** in C++, Java, and Python · **Project Euler Top 1%** |
+| **Practice** | **1,500+ problems solved** across platforms including <img src="./assets/logos/leetcode.svg" height="17" alt=""> LeetCode, CSES, and HackerRank |
+
+<img src="./assets/logos/icpc.svg" height="34" alt=""> [ICPC profile](https://icpc.global/ICPCID/EDDQBADH7378)
+
+## Research experience
+
+| Organization | Work |
+| :--- | :--- |
+| <img src="./assets/logos/iit-gandhinagar.png" height="25" alt=""> **IIT Gandhinagar · C4 Lab** | **ML Research Intern** · Oct 2026–present. Applied ML for green chemistry. |
+| **IIT Ropar · VLED Lab** | **Research Intern** · Oct 2026. |
+| <img src="./assets/logos/iit-roorkee.png" height="25" alt=""> **IIT Roorkee** | **ML Research Intern** · Jun–Oct 2026. Worked on Ganga River water-quality modeling and geospatial analysis. |
+| **IIT (BHU) Varanasi** | **Summer Research Intern** · 2026. |
+| **IIIT Pune** | **Summer Research Intern** · 2026. Worked on post-quantum cryptography for IoT. |
+| **Pune Institute of Computer Technology** | **Cybersecurity Research Intern** · 2026. Focused on network security and vulnerability assessment. |
+| **National Student Research Institution** | **AI Researcher** · Sep–Nov 2026. Model experiments and benchmarking. |
+| **Vicharanashala · Lab for Education Design** | **Research Intern** · Oct–Nov 2026. |
+
+<details>
+<summary><strong>Additional research & service</strong></summary>
+
+- **NASA AI/ML Analysis Working Group** · Researcher, Oct 2025–May 2026.
+- **Project GenomeChain** · Research contributor, 2026.
+- **India Space Week** · Research intern, 2026. **Agnirva Space Community** · Trainee, 2025.
+- **International Journal of Innovative Research in Technology** · Reviewer, 2025–26.
+- **Australian Institute of Physics** · Student associate, Jun–Oct 2025.
+
+</details>
+
+## Software engineering experience
+
+| Organization | Work |
+| :--- | :--- |
+| **Dreamians** | **Software Engineer** · Nov–Dec 2026. Part-time software engineering and design. |
+| **Outlier** | **Freelance AI Engineer** · Mar–Jun 2026. Evaluated 1,000+ LLM responses, built 50+ prompting and evaluation workflows, and analyzed errors across 10+ domains. |
+| **Senior Sensee** | **Software Engineering Intern** · Apr–May 2026. Worked on backend services and APIs and resolved 20+ issues. |
+| **Codacy** | **AI Intern** · Mar–Apr 2025. Worked on LLM-based code intelligence workflows. |
+| **StudyMart** | **Software Engineer** · Jan 2023–Feb 2025. Shipped 15+ full-stack features and worked on 10+ REST APIs for a platform serving 4,000+ users. |
+
+<details>
+<summary><strong>Additional roles</strong></summary>
+
+**FlyRank AI** · ML Intern · **Grabit** · Founding Technical Team Lead · **Novaq** · Security Engineer · **Midnight** · Nightforce Ambassador.
+
+</details>
+
+## Open source, mentorship & developer communities
+
+| Community | Role and contribution |
+| :--- | :--- |
+| <img src="./assets/logos/oscode.png" height="25" alt=""> **OSCode, Pune** | **Program Manager**. Coordinate technical programs and campus chapter development. [OSCode](https://www.linkedin.com/company/oscode/) |
+| <img src="./assets/logos/aws-sbg-iitj.png" height="25" alt=""> **AWS Student Builders Group, IIT Jodhpur** | **Organizer & Club Lead**. Helped grow the group to 500+ members in its first three days by setting up the leadership team, outreach, and community channels. [How the group started](https://builder.aws.com/content/3NODfmC8u8J722cf2Ch9FwBy02c/the-story-behind-aws-student-builder-group-at-iit-jodhpur) |
+| <img src="./assets/logos/swift-iitj.png" height="25" alt=""> **Swift Coding Club, IIT Jodhpur** | **Organizer & Club Lead**. Lead a student developer community focused on Swift, SwiftUI, and iOS. |
+| <img src="./assets/logos/kug-pune.png" height="25" alt=""> **Kotlin User Group Pune** | **Community Organizer**. Help developers and students connect through talks, workshops, and technical discussions. [KUG Pune](https://kugpune.vercel.app/) · [LinkedIn](https://www.linkedin.com/company/kotlinpune/) |
+| <img src="./assets/logos/google-for-education.png" height="14" alt=""> **Google for Education** | **Pune ELP Circle Facilitator** and former **Applied CS Skills Facilitator**. Delivered workshops on AI, cloud technologies, and productivity tools. |
+| <img src="./assets/logos/icpc.svg" height="25" alt=""> **ICPC AsiaWest Amritapuri** | **Former campus ambassador, student mentor & coach**. Helped contestants develop problem-solving skills and prepare for competitions. |
+
+**17× open-source mentor · 500+ students mentored.** Programs include GirlScript Summer of Code (2025 and 2026), Social Winter of Code, Social Summer of Code, Kharagpur Winter of Code, Elite Coders Winter of Code, and Open Source Connect. I’ve also mentored through USAII’s Global AI Hackathon, Unstop, and the Microsoft Learn Student Ambassador PCU chapter.
+
+## Hackathons & recognition
+
+- **3× hackathon winner · 10+ finalist finishes · 3× juror**. Won the **Best Use of Gemma 4** track at Hacktoberfest HackFest ACES. Served as a jury member and mentor at the Innovate India National Hackathon.
+- **Okinawa CodeRace 2026** champion · **Google Big Code 2026** national finalist · **Nexus Spring of Code 2026** Top 50 contributor.
+- **Microsoft India Excel Championship 2026** national finalist and Rank 4 in Qualifier Round 3 · **Microsoft Elevate Educator Expert 2026–27**.
+- **WorldQuant BRAIN Gold Tier** · **#1 at IIT Jodhpur by Codolio C Score** · **Techneon 2026** poster presentation runner-up · **PortSwigger Burp Champion 2026**.
+- **Young Researchers Award** · **AWS AI & ML Scholar** · **Google GEAR mentee** · **Aspire Leaders Program 2026**.
+
+## Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | <img height="34" src="https://skillicons.dev/icons?i=cpp,c,py,java,js,ts,kotlin,swift,go,rust,bash&amp;theme=dark" alt="C++, C, Python, Java, JavaScript, TypeScript, Kotlin, Swift, Go, Rust, Bash"> <br> <img src="./assets/logos/ruby.svg" height="27" alt="Ruby"> <img src="./assets/logos/matlab.svg" height="27" alt="MATLAB"> |
+| **ML & scientific computing** | <img height="34" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&amp;theme=dark" alt="PyTorch, TensorFlow, OpenCV"> <br> <img src="./assets/logos/sklearn.svg" height="27" alt="scikit-learn"> <img src="./assets/logos/numpy.svg" height="27" alt="NumPy"> <img src="./assets/logos/pandas.svg" height="27" alt="pandas"> <img src="./assets/logos/scipy.svg" height="27" alt="SciPy"> <img src="./assets/logos/jupyter.svg" height="27" alt="Jupyter"> `FAISS` |
+| **Frontend** | <img height="34" src="https://skillicons.dev/icons?i=react,nextjs,tailwind&amp;theme=dark" alt="React, Next.js, Tailwind CSS"> |
+| **Backend & databases** | <img height="34" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,postgres,mysql,mongodb,redis,firebase&amp;theme=dark" alt="Node.js, Express, FastAPI, Django, Flask, PostgreSQL, MySQL, MongoDB, Redis, Firebase"> |
+| **Cloud, DevOps & tooling** | <img height="34" src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,githubactions,linux&amp;theme=dark" alt="AWS, Google Cloud, Docker, Kubernetes, Git, GitHub Actions, Linux"> |
+
+## Education & credentials
+
+- <img src="./assets/logos/iit-jodhpur.png" height="27" alt=""> **IIT Jodhpur** · B.Sc. in Applied Artificial Intelligence & Data Science, 2026–present · Class of 2029.
+- **Yashwantrao Chavan Maharashtra Open University** · B.A. studies in Psychology, 2025–present.
+- **Pimpri Chinchwad University** · B.Tech. studies in Computer Science & Engineering, Aug 2025–Mar 2026.
+- **University of Oxford** · COMPOS mathematics enrichment programme, 2024–25.
+- **Additional study** · University of Tokyo GCI World September Program, Johns Hopkins machine learning, MITx Supply Chain MicroMasters coursework, and Peking University Mandarin study.
+
+<details>
+<summary><strong>Certifications & courses</strong></summary>
+
+| Provider | Credentials |
+| :--- | :--- |
+| **Google** | MLOps for Generative AI · Machine Learning |
+| **Anthropic** | Introduction to Model Context Protocol · AI Fluency for Builders · Claude 101 |
+| **AWS** | AWS Educate ML Foundations · AWS Knowledge: Serverless |
+| **Oracle, Fortinet & Meta** | Oracle Agentic AI Foundations Associate · Fortinet Certified Cybersecurity Associate · Meta Full Stack |
 
 </details>
 
 <details>
-<summary><b>Education & certifications</b></summary>
-<br/>
+<summary><strong>Languages</strong></summary>
 
-```text
-Indian Institute of Technology Jodhpur   B.Sc., Applied AI & Data Science      2026 – 2029
-Massachusetts Institute of Technology    MicroMasters, Supply Chain (MITx)     2025 – 2026
-University of Oxford                     COMPOS, Theoretical & Math Physics    2024 – 2025
-Johns Hopkins University                 Certification, Machine Learning       2026
-Peking University                        Chinese Language (HSK 1–6)            2026
-University of Tokyo                      GCI World, September Program          2026
-```
-
-**Certifications:** Oracle Agentic AI Foundations Associate · Fortinet Certified Cybersecurity Associate · Google ML (Coursera) · Meta Full Stack (Coursera) · AWS Educate ML Foundations · AWS Knowledge: Serverless
+| Fluency | Languages |
+| :--- | :--- |
+| Native / bilingual | Marathi, Hindi |
+| Full professional | English |
+| Professional working | Mandarin, Konkani |
+| Limited working | Spanish, Sanskrit |
+| Elementary | Russian, Bhojpuri, Gujarati |
 
 </details>
 
-<details>
-<summary><b>Languages</b></summary>
-<br/>
+## Let’s connect
 
-| Language | Fluency |
-|---|---|
-| English | Full Professional |
-| Marathi, Hindi | Native / Bilingual |
-| Chinese (Mandarin), Konkani | Professional Working |
-| Russian, Bhojpuri, Gujarati | Elementary |
-| Spanish, Sanskrit | Limited Working |
+I’m open to **ML research collaborations, software engineering and AI opportunities, open-source projects, and competitive programming mentorship**.
 
-</details>
+[LinkedIn](https://www.linkedin.com/in/vishwanath-barve-151146323/) · [Email](mailto:vishwanathbarve1@gmail.com) · [Mentorship on Topmate](https://topmate.io/vishwanath_barve)
 
-<br/>
-
-## 📫 Let's Connect
-
-<div align="center">
-
-Open to research collaborations, AI engineering opportunities, software development, open-source initiatives, and innovative projects — let's talk.
-
-<a href="https://www.linkedin.com/in/vishwanathbarve-151146323"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:vishwanathbarve1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://topmate.io/vishwanath_barve"><img src="https://img.shields.io/badge/Topmate-Book%20a%20Call-FF6B6B?style=for-the-badge"/></a>
-<a href="https://icpc.global/ICPCID/EDDQBADH7378"><img src="https://img.shields.io/badge/ICPC%20ID-EDDQBADH7378-E63946?style=for-the-badge"/></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+<!--
+Logo sources:
+- OSCode, Google for Education, AWS SBG IIT Jodhpur, Swift IIT Jodhpur and KUG Pune: KUG Pune website assets.
+- IIT Jodhpur: https://iitj.ac.in/main/en/institute-logo
+- IIT Gandhinagar and IIT Roorkee: https://www.uxdt.nic.in/documents/iit/
+- ICPC Foundation: https://news.icpc.global/press/
+- Technology and contest icons: https://github.com/devicons/devicon and https://github.com/simple-icons/simple-icons
+-->
