@@ -20,7 +20,7 @@
 
 ## About me
 
-Hey, I’m **Vishwanath Barve but they call me Oggy**, I'm an IIT Jodhpur undergraduate studying **Applied Artificial Intelligence & Data Science**. I work across software engineering, machine learning research, and competitive programming. I enjoy taking a problem from the math and algorithm design through implementation, evaluation, and deployment.
+Hey, I’m **Vishwanath Barve**, an IIT Jodhpur undergraduate studying **Applied Artificial Intelligence & Data Science**. I work across software engineering, machine learning research, and competitive programming. I enjoy taking a problem from the math and algorithm design through implementation, evaluation, and deployment.
 
 I’m a **Program Manager at OSCode** in Pune, a **machine learning research intern at IIT Gandhinagar’s C4 Lab**, and an **ICPC rank holder** with experience coaching competitive programmers. I’ve spent 8+ years coding, solved 1,500+ programming problems, and mentored 500+ students and developers through open-source programs and technical communities.
 
