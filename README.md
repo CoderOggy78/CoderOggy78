@@ -87,9 +87,9 @@ I’ve coached competitive programmers and work on **algorithms, data structures
 
 | Organization | Work |
 | :--- | :--- |
-| <img src="./assets/logos/iit-gandhinagar.png" height="25" alt=""> **IIT Gandhinagar · C4 Lab** | **ML Research Intern** · Oct 2026–present. Applied ML for green chemistry. |
+| **IIT Gandhinagar · C4 Lab** | **ML Research Intern** · Oct 2026–present. Applied ML for green chemistry. |
 | **IIT Ropar · VLED Lab** | **Research Intern** · Oct 2026. |
-| <img src="./assets/logos/iit-roorkee.png" height="25" alt=""> **IIT Roorkee** | **ML Research Intern** · Jun–Oct 2026. Worked on Ganga River water-quality modeling and geospatial analysis. |
+| **IIT Roorkee** | **ML Research Intern** · Jun–Oct 2026. Worked on Ganga River water-quality modeling and geospatial analysis. |
 | **IIT (BHU) Varanasi** | **Summer Research Intern** · 2026. |
 | **IIIT Pune** | **Summer Research Intern** · 2026. Worked on post-quantum cryptography for IoT. |
 | **Pune Institute of Computer Technology** | **Cybersecurity Research Intern** · 2026. Focused on network security and vulnerability assessment. |
