@@ -33,9 +33,9 @@ I’m a **Program Manager at OSCode** in Pune, a **machine learning research int
 
 ## Currently
 
-- <img src="./assets/logos/oscode.png" height="27" alt=""> **OSCode · Program Manager, Pune**. I plan open-source programs, coordinate campus outreach, and help student teams launch chapters and create contribution opportunities. [OSCode](https://www.linkedin.com/company/oscode/)
-- <img src="./assets/logos/iit-gandhinagar.png" height="27" alt=""> **IIT Gandhinagar · ML Research Intern, C4 Lab**. I apply machine learning to green chemistry as part of the lab’s research.
-- <img src="./assets/logos/google-for-education.png" height="15" alt=""> **Google for Education · ELP Circle Facilitator, Pune Division**. I facilitate the Pune circle and previously delivered applied CS workshops on AI and cloud tools.
+- **OSCode · Program Manager, Pune**. I plan open-source programs, coordinate campus outreach, and help student teams launch chapters and create contribution opportunities.
+- **IIT Gandhinagar · ML Research Intern, C4 Lab**. I apply machine learning to green chemistry as part of the lab’s research.
+- **Google for Education · ELP Circle Facilitator, Pune Division**. I facilitate the Pune circle and previously delivered applied CS workshops on AI and cloud tools.
 
 ## Featured projects
 
